@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOOR ELITE Academy - Join Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Join Us</h1>
+        <p>Become a Member of NOOR ELITE Academy</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="join.html" class="active">Join Us</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Membership Form</h2>
+            <form id="joinForm">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Student ID</label>
+                <input type="text" placeholder="Enter your student ID" required>
+
+                <label>Academic Year</label>
+                <select>
+                    <option>First Year</option>
+                    <option>Second Year</option>
+                    <option>Third Year</option>
+                    <option>Fourth Year</option>
+                    <option>Fifth Year</option>
+                </select>
+
+                <label>Areas of Interest</label>
+                <textarea rows="4" placeholder="Tell us what you like..."></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <p><b>Email:</b>
+            <p><a href="mailto:info@noorelite.com">info@noorelite.com</a></p>
+            <p><b>Office Location:</b> Student Activities Building, Room 101</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NOOR ELITE Academy | Created by Noor</p>
+    </footer>
+    <script>
+        document.getElementById('joinForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('تم التسجيل بنجاح! شكراً لانضمامك لـ NOOR ELITE ✨');
+            this.reset();
+        });
+    </script>
+
+</body>
+
+</html>
